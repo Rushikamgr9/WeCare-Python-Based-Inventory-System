@@ -1,0 +1,3 @@
+Sunscreen, CeraVe, 215, 2500, United States
+Body Lotion, Nivea, 290, 950, India
+Face Wash, Himalaya, 290, 600, Nepal
