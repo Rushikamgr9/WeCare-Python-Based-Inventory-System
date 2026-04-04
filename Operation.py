@@ -59,24 +59,7 @@ def generate_invoice(transaction_type, name, items):
     print(f"Invoice saved as: {filename}")
 
 def purchase_product():
-    """
-    Handles the purchasing and restocking of products in the WeCare system.
 
-    This function:
-    - Prompts the user for product name, brand, and quantity.
-    - Checks if the product already exists in the inventory.
-      - If it exists, the quantity is increased by the given amount.
-      - If it does not exist, the function prompts the user for cost price and country,
-        creates a new product entry, and adds it to the inventory.
-    - Writes the updated product list back to the 'products.txt' file.
-    - Prompts the user for the vendor name.
-    - Generates and saves a purchase invoice containing product details.
-
-    This function relies on:
-    - read_products() from read_file.py to read product data.
-    - write_products() from write_file.py to write updated product data.
-    - generate_invoice() from invoice.py to generate a restocking invoice.
-    """
 
     products = read_products()
 
